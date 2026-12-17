@@ -17,7 +17,7 @@ export interface ProjectLink {
   monogramBg: string;
 }
 
-export const PROFILE_AVATAR_SRC = '/assets/aistudio/Screenshot_20261217_195032_Gallery_78f610e5.jpg';
+export const PROFILE_AVATAR_SRC = './assets/aistudio/Screenshot_20261217_195032_Gallery_78f610e5.jpg';
 
 export const PROJECTS: ProjectLink[] = [
   {
@@ -28,7 +28,7 @@ export const PROJECTS: ProjectLink[] = [
     category: 'music',
     categoryLabel: 'Music Streaming',
     description: 'Music streaming platform with synced lyrics and offline listening.',
-    logoSrc: '/logos/mouziketna.svg',
+    logoSrc: './logos/mouziketna.svg',
     fallbackLogoSrc: 'https://mouziketna-amrb.onrender.com/icon-192.png',
     logoFit: 'cover',
     accentHoverBorder: 'hover:border-orange-500/45 dark:hover:border-orange-500/40',
@@ -44,7 +44,7 @@ export const PROJECTS: ProjectLink[] = [
     category: 'watch',
     categoryLabel: 'Movies & TV Shows',
     description: 'Ad-free cinema, movies, TV series, and live watch parties.',
-    logoSrc: '/logos/talfzetna.png',
+    logoSrc: './logos/talfzetna.png',
     fallbackLogoSrc: 'https://talfzetna.onrender.com/pwa-192x192.png',
     logoFit: 'padded-dark',
     accentHoverBorder: 'hover:border-red-600/45 dark:hover:border-red-500/40',
@@ -60,7 +60,7 @@ export const PROJECTS: ProjectLink[] = [
     category: 'watch',
     categoryLabel: 'Turkish TV Shows',
     description: 'Dedicated streaming platform for Turkish series and dramas.',
-    logoSrc: '/logos/rhayma.svg',
+    logoSrc: './logos/rhayma.svg',
     fallbackLogoSrc: 'https://rhayma.onrender.com/icon.svg',
     logoFit: 'cover',
     accentHoverBorder: 'hover:border-rose-600/45 dark:hover:border-rose-500/40',
@@ -76,7 +76,7 @@ export const PROJECTS: ProjectLink[] = [
     category: 'access',
     categoryLabel: 'Netflix Access',
     description: 'Portal giving out free Netflix accounts and quick setup guides.',
-    logoSrc: '/logos/netflixna.png',
+    logoSrc: './logos/netflixna.png',
     fallbackLogoSrc: 'https://netflixna.urshabib.workers.dev/src/logo.png',
     logoFit: 'wordmark-dark',
     accentHoverBorder: 'hover:border-red-500/45 dark:hover:border-red-500/40',
