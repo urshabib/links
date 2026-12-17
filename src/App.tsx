@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Moon, Sun } from 'lucide-react';
 import { PROFILE_AVATAR_SRC, PROJECTS } from './data/projects';
 import { ProjectCard } from './components/ProjectCard';
+import { AmbientBackground } from './components/AmbientBackground';
 
 async function copyTextSafe(text: string): Promise<boolean> {
   try {
@@ -71,11 +72,7 @@ export default function App() {
 
   return (
     <div className="relative min-h-screen bg-[#FAFAFA] text-zinc-900 dark:bg-[#08080A] dark:text-zinc-100 transition-colors duration-200 flex flex-col">
-      {/* Subtle ambient depth gradient at top */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none fixed inset-x-0 top-0 h-[420px] bg-[radial-gradient(ellipse_60%_50%_at_50%_-10%,rgba(225,29,72,0.10),transparent_70%)] dark:bg-[radial-gradient(ellipse_60%_55%_at_50%_-10%,rgba(225,29,72,0.14),transparent_72%)]"
-      />
+      <AmbientBackground />
 
       {/* Minimal Top Utility Bar — Theme Toggle Only */}
       <header className="relative z-10 mx-auto flex w-full max-w-[640px] items-center justify-end px-5 sm:px-6 pt-6 pb-2">
@@ -83,7 +80,7 @@ export default function App() {
           type="button"
           onClick={() => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))}
           aria-label={theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'}
-          className="flex h-10 w-10 items-center justify-center rounded-xl border border-zinc-200/90 dark:border-white/[0.08] bg-white/80 dark:bg-[#111115]/80 text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:border-zinc-300 dark:hover:border-white/[0.16] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500"
+          className="flex h-10 w-10 items-center justify-center rounded-xl border border-zinc-200/90 dark:border-white/[0.08] bg-white/80 dark:bg-[#111115]/80 backdrop-blur-md text-zinc-600 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 hover:border-zinc-300 dark:hover:border-white/[0.16] transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rose-500"
         >
           {theme === 'dark' ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
         </button>
@@ -140,6 +137,16 @@ export default function App() {
               onCopyUrl={handleCopyUrl}
             />
           ))}
+
+          {/* More Coming Soon Teaser */}
+          <div className="mt-1 flex flex-col items-center justify-center rounded-2xl border border-dashed border-zinc-300/80 dark:border-white/[0.1] bg-white/45 dark:bg-[#111115]/45 backdrop-blur-sm px-6 py-5 text-center">
+            <p className="font-display text-sm font-semibold tracking-wide text-zinc-700 dark:text-zinc-300">
+              More coming soon...
+            </p>
+            <p className="mt-1 text-xs text-zinc-500 dark:text-zinc-500">
+              New platforms and projects are in the works.
+            </p>
+          </div>
         </section>
       </main>
 

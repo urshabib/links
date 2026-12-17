@@ -21,6 +21,86 @@
   }
 }
 
+@keyframes ambient-drift-a {
+  0% {
+    transform: translate3d(-8%, -6%, 0) scale(1) rotate(0deg);
+  }
+  33% {
+    transform: translate3d(10%, 4%, 0) scale(1.08) rotate(8deg);
+  }
+  66% {
+    transform: translate3d(-3%, 10%, 0) scale(0.96) rotate(-6deg);
+  }
+  100% {
+    transform: translate3d(-8%, -6%, 0) scale(1) rotate(0deg);
+  }
+}
+
+@keyframes ambient-drift-b {
+  0% {
+    transform: translate3d(10%, 8%, 0) scale(1.05) rotate(0deg);
+  }
+  40% {
+    transform: translate3d(-10%, -4%, 0) scale(0.95) rotate(-10deg);
+  }
+  75% {
+    transform: translate3d(6%, -10%, 0) scale(1.06) rotate(6deg);
+  }
+  100% {
+    transform: translate3d(10%, 8%, 0) scale(1.05) rotate(0deg);
+  }
+}
+
+@keyframes ambient-drift-c {
+  0% {
+    transform: translate3d(0%, 0%, 0) scale(1);
+    opacity: 0.45;
+  }
+  50% {
+    transform: translate3d(-12%, -8%, 0) scale(1.12);
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(0%, 0%, 0) scale(1);
+    opacity: 0.45;
+  }
+}
+
+@keyframes beam-sweep {
+  0% {
+    transform: translate3d(-35%, -25%, 0) rotate(-18deg);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(25%, 10%, 0) rotate(-12deg);
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate3d(-35%, -25%, 0) rotate(-18deg);
+    opacity: 0.25;
+  }
+}
+
+.animate-ambient-a {
+  animation: ambient-drift-a 22s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-ambient-b {
+  animation: ambient-drift-b 28s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-ambient-c {
+  animation: ambient-drift-c 19s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-beam-sweep {
+  animation: beam-sweep 24s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;

@@ -37,7 +37,7 @@ export function ProjectCard({ project, index, copiedId, onCopyUrl }: ProjectCard
 
   return (
     <article
-      className={`group relative flex items-center gap-3 sm:gap-4 rounded-2xl border border-zinc-200/90 dark:border-white/[0.08] bg-white dark:bg-[#111115] p-3.5 sm:p-4 transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-0.5 hover:bg-zinc-50/70 dark:hover:bg-[#16161B] ${project.accentHoverBorder}`}
+      className={`group relative flex items-center gap-3 sm:gap-4 rounded-2xl border border-zinc-200/90 dark:border-white/[0.08] bg-white/85 dark:bg-[#111115]/80 backdrop-blur-md p-3.5 sm:p-4 transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-0.5 hover:bg-white/95 dark:hover:bg-[#16161B]/90 ${project.accentHoverBorder}`}
     >
       <a
         href={project.url}
