@@ -81,15 +81,9 @@ export function ProjectCard({ project, index, copiedId, onCopyUrl }: ProjectCard
             {project.description}
           </p>
 
-          <div className="mt-2 flex items-center gap-2 text-xs text-zinc-500 dark:text-zinc-500 min-w-0">
-            <span className="whitespace-nowrap shrink-0 text-zinc-600 dark:text-zinc-400 font-medium">
-              {project.categoryLabel}
-            </span>
-            <span aria-hidden="true" className="text-zinc-300 dark:text-zinc-700">
-              ·
-            </span>
-            <span className="truncate">{project.domain}</span>
-          </div>
+          <p className="mt-2 text-xs font-medium text-zinc-600 dark:text-zinc-400 truncate">
+            {project.categoryLabel}
+          </p>
         </div>
 
         <div
