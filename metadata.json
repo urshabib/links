@@ -1,0 +1,6 @@
+{
+  "name": "Habib's Hub",
+  "description": "All of Habib's streaming and entertainment platforms in one place: Mouziketna, Talfzetna, Rhayma TV, and Netflixna.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
